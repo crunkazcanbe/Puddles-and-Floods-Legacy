@@ -1,0 +1,10 @@
+puddleflood.doPuddles=Kałuże
+puddleflood.doPuddles.tooltip=Kałuże
+puddleflood.updateDelay=Opóźnienie pomiędzy aktualizacjami kałuż
+puddleflood.updateDelay.tooltip=Opóźnienie pomiędzy aktualizacjami kałuż
+puddleflood.updateStep=Wielkość zmiany pokrycia kałuż
+puddleflood.updateStep.tooltip=Wielkość zmiany pokrycia kałuż
+puddleflood.rainLevel=Pokrycie podczas desczu
+puddleflood.rainLevel.tooltip=Pokrycie podczas desczu
+puddleflood.stormLevel=Pokrycie podczas burzy
+puddleflood.stormLevel.tooltip=Pokrycie podczas burzy

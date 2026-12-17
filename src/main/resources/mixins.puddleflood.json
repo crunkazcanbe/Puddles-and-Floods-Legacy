@@ -1,0 +1,11 @@
+{
+  "package": "pigcart.puddleflood.mixin",
+  "required": true,
+  "refmap": "mixins.puddleflood.refmap.json",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["MixinBlockDynamicLiquid", "MixinBlockSnow", "MixinEntity"],
+  "client": ["MixinParticleDrip", "MixinNetHandlerPlayClient", "MixinBlockFluidRenderer"],
+  "injectors": {"defaultRequire": 1}
+}

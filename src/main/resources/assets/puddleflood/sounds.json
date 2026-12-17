@@ -1,0 +1,11 @@
+{
+  "puddle.step": {
+    "sounds": [
+      "puddleflood:step1",
+      "puddleflood:step2",
+      "puddleflood:step3",
+      "puddleflood:step4"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  }
+}

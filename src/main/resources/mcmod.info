@@ -1,0 +1,12 @@
+[{
+  "modid": "puddleflood",
+  "name": "Puddles & Floods Legacy",
+  "description": "1.12.2 port of Puddles & Floods by PigCart (MIT). Puddles form in the rain, below dripping blocks, behind flowing water, splash potions, broken filled cauldrons and melting snow, then dry up when the rain stops. At river and sea level the puddles join up so rivers visibly flood their banks. Splashy footsteps in puddles. /puddleflood opens the config, /puddleflood debug shows what the mod sees.",
+  "version": "${mod_version}",
+  "mcversion": "1.12.2",
+  "url": "https://github.com/PigCart/puddles-floods",
+  "authorList": ["PigCart", "crunkazcanbe (1.12.2 port)"],
+  "credits": "Original Puddles & Floods code, models, textures and sounds: MIT, PigCart. Translations by the original contributors.",
+  "logoFile": "icon.png",
+  "dependencies": []
+}]

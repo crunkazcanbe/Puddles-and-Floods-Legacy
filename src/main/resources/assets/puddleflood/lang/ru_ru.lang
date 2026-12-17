@@ -1,0 +1,11 @@
+puddleflood.doPuddles=Лужи
+puddleflood.doPuddles.tooltip=Лужи
+puddleflood.title=Настройки луж
+puddleflood.updateDelay=Задержка между обновлениями луж
+puddleflood.updateDelay.tooltip=Задержка между обновлениями луж
+puddleflood.updateStep=Значение для обновления покрытия луж на
+puddleflood.updateStep.tooltip=Значение для обновления покрытия луж на
+puddleflood.rainLevel=Покрытие во время дождя
+puddleflood.rainLevel.tooltip=Покрытие во время дождя
+puddleflood.stormLevel=Покрытие во время штормов
+puddleflood.stormLevel.tooltip=Покрытие во время штормов

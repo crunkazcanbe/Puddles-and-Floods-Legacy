@@ -1,0 +1,10 @@
+puddleflood.doPuddles=Charcos
+puddleflood.doPuddles.tooltip=Charcos
+puddleflood.updateDelay=Retraso entre actualizaciones de charcos
+puddleflood.updateDelay.tooltip=Retraso entre actualizaciones de charcos
+puddleflood.updateStep=Cantidad de actualización de cobertura de charcos
+puddleflood.updateStep.tooltip=Cantidad de actualización de cobertura de charcos
+puddleflood.rainLevel=Cobertura durante la lluvia
+puddleflood.rainLevel.tooltip=Cobertura durante la lluvia
+puddleflood.stormLevel=Cobertura durante tormentas
+puddleflood.stormLevel.tooltip=Cobertura durante tormentas
